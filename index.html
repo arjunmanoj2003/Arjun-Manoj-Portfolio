@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arjun Manoj | Portfolio</title>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: #0a0a0a;
+        color: #fff;
+    }
+    .navbar{
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: rgba(0,0,0,0.6);
+        padding: 15px;
+        display: flex;
+        justify-content: center;
+        backdrop-filter: blur(10px);
+        z-index: 1000;
+    }
+    .navbar ul{
+        display: flex;
+        gap: 25px;
+        list-style: none;
+    }
+    .navbar a{
+        color: #00eaff;
+        text-decoration: none;
+        font-weight: 500;
+        transition: .3s;
+    }
+    .navbar a:hover{
+        color: #fff;
+    }
+    header {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: url('bg.jpg') center/cover no-repeat, linear-gradient(135deg, #0d0d0d, #1f1f1f);
+        background-blend-mode: overlay;
+        text-align: center;
+        padding-top: 60px;
+        animation: fadeIn 1.5s ease-in-out;
+    }
+    @keyframes fadeIn {
+        0%{opacity:0; transform: translateY(-20px);} 
+        100%{opacity:1; transform: translateY(0);} 
+    }
+    header img {
+        width: 220px;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 5px solid #00eaff;
+        box-shadow: 0 0 25px #00eaff;
+        animation: glow 2s infinite alternate ease-in-out;
+    }
+    @keyframes glow {
+        0% { box-shadow: 0 0 10px #00eaff; }
+        100% { box-shadow: 0 0 35px #00eaff; }
+    }
+    h1 {
+        margin: 15px 0 5px;
+        font-size: 2.8rem;
+        font-weight: 600;
+    }
+    p.sub-title{
+        font-size: 1.2rem;
+        opacity: .8;
+    }
+    section {
+        width: 85%;
+        margin: 30px auto;
+        padding: 30px;
+        background: rgba(255,255,255,0.05);
+        border-radius: 15px;
+        border: 1px solid rgba(0,255,255,0.1);
+        backdrop-filter: blur(12px);
+        transition: transform .4s ease, box-shadow .4s ease;
+    }
+    section:hover{
+        transform: translateY(-8px);
+        box-shadow: 0 0 25px rgba(0,255,255,0.2);
+    }
+    h2{
+        color: #00eaff;
+        margin-bottom: 15px;
+        font-weight: 600;
+        border-left: 4px solid #00eaff;
+        padding-left: 10px;
+    }
+    ul li{
+        padding: 6px 0;
+        opacity: .9;
+    }
+    a{
+        color: #00eaff;
+        text-decoration: none;
+    }
+    footer{
+        text-align:center;
+        padding:15px;
+        background:#111;
+        margin-top:30px;
+        font-size: .9rem;
+        opacity: .7;
+    }
+    @media(max-width: 600px){
+        .navbar ul{
+            gap: 12px;
+        }
+        header img{
+            width:160px;
+            height:160px;
+        }
+        h1{
+            font-size:2rem;
+        }
+        section{
+            width:95%;
+            padding:20px;
+        }
+    }
+
+    /* Scroll Animation */
+    section{
+        opacity:0;
+        transform:translateY(40px);
+        transition:all 0.8s ease-out;
+    }
+    section.show{
+        opacity:1;
+        transform:translateY(0);
+    }
+</style>
+</head>
+<body>
+    
+    <nav class="navbar">
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <img src="https://i.postimg.cc/nLrHYhmg/6132156500966231370.jpg" alt="Profile Photo">
+        <h1>Arjun Manoj</h1>
+        <p class="sub-title">Electronics & Communication Engineer | Web Developer</p>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am an Electronics and Communication Engineering student passionate about web development. Skilled in HTML, CSS, JavaScript and React.js, with strong problem-solving skills.</p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript, React.js</li>
+            <li>Bootstrap, Tailwind CSS</li>
+            <li>GitHub, VS Code</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <ul>
+            <li>Hotel Booking Website (React.js, Stripe, EmailJS)</li>
+            <li>E-Commerce Website using HTML5 & CSS3</li>
+            <li>Assistive Nurse Robot for Hospitals (Final Year Project)</li>
+            <li>Electric Vehicle Charge Monitoring & Fire Protection System (Mini Project)</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email : <a href="mailto:arjun221189manoj@gmail.com">arjun221189manoj@gmail.com</a></p>
+        <p>Phone : +91 9745178896</p>
+        <p>LinkedIn : <a href="https://linkedin.com/in/arjun221189manoj" target="_blank">View Profile</a></p>
+        <p>GitHub : <a href="https://github.com/arjunmanoj2003" target="_blank">github.com/arjunmanoj2003</a></p>
+    </section>
+
+    <footer>
+        <p>© 2025 Arjun Manoj | All Rights Reserved</p>
+    </footer>
+
+<script>
+const sections = document.querySelectorAll('section');
+const options = { threshold: 0.2 };
+const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add('show');
+        }
+    })
+}, options);
+sections.forEach(sec=> observer.observe(sec));
+</script>
+</body>
+</html>
